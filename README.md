@@ -56,7 +56,7 @@ Desenvolvedor Web e estudante de **Sistemas para Internet**. Tenho atuação vol
   - 🔗 [Ver Repositório](https://github.com/Kauavv/Mentalis)
 
 - **💈 Sistema de Agendamento para Barbearia:** Aplicação web para gestão de horários e agendamentos de clientes de forma prática.
-  - 🔗 [Ver Repositório](https://github.com/Kauavv/barbearia-app)
+  - 🔗 [Ver App](https://razor-elegance-app.lovable.app/login)
 
 ---
 
