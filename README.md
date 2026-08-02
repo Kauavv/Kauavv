@@ -76,10 +76,6 @@ Desenvolvedor Web e estudante de **Sistemas para Internet**. Tenho atuação vol
 - 💡 Buscando oportunidades para iniciar minha jornada profissional na área de TI!
 
 ---
-### 📊 Estatísticas
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kauavv&show_icons=true)
-<br/>
 
 📫 **Vamos nos conectar?**
 - [LinkedIn](https://www.linkedin.com/in/kauavv)
