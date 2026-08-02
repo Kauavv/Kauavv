@@ -53,10 +53,10 @@ Desenvolvedor Web e estudante de **Sistemas para Internet**. Tenho atuação vol
 ### 🚀 Projetos em Destaque
 
 - **🧠 Mentails:** Plataforma web informativa e de apoio à saúde mental. Inclui exercícios de relaxamento, fórum anônimo e área para psicólogos credenciados (CRP).
-  - 🔗 [Ver Repositório](https://github.com/seu-usuario/mentails)
+  - 🔗 [Ver Repositório](https://github.com/Kauavv/mentails)
 
 - **💈 Sistema de Agendamento para Barbearia:** Aplicação web para gestão de horários e agendamentos de clientes de forma prática.
-  - 🔗 [Ver Repositório](https://github.com/seu-usuario/barbearia-app)
+  - 🔗 [Ver Repositório](https://github.com/Kauavv/barbearia-app)
 
 ---
 
